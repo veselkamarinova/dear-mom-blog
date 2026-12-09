@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9f904d9cf8771cb26845b2dc0a65c4dc",
+    "content-hash": "fb05bdf60966579c28e438a76e4be517",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -4023,21 +4023,20 @@
         },
         {
             "name": "drupal/easy_email",
-            "version": "3.0.10",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email.git",
-                "reference": "3.0.10"
+                "reference": "4.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/easy_email-3.0.10.zip",
-                "reference": "3.0.10",
-                "shasum": "c5911af2a2eb9ca41d50b729cfaa720ea8a441b1"
+                "url": "https://ftp.drupal.org/files/projects/easy_email-4.0.0.zip",
+                "reference": "4.0.0",
+                "shasum": "fbe99d4ec985191debcab5e0f609973dda5a095d"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/jquery_ui_resizable": "^2",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/token": "^1.0"
             },
             "require-dev": {
@@ -4051,8 +4050,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.10",
-                    "datestamp": "1794855655",
+                    "version": "4.0.0",
+                    "datestamp": "1796666935",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -4087,7 +4086,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/easy_email"
             },
-            "published-time": "2026-11-16T19:00:32+00:00"
+            "published-time": "2026-12-07T18:08:23+00:00"
         },
         {
             "name": "drupal/easy_email_theme",
