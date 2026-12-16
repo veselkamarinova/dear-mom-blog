@@ -5,7 +5,10 @@
 SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )"
 cd $SCRIPT_DIR/..
 
-# Create environment specific files.
+# Create environment specific files. The folder does not exist in a fresh clone
+# until the Drupal scaffold runs, and settings.php must be in place before DDEV
+# starts so DDEV does not generate its own.
+mkdir -p web/sites/default
 cp resources/ddev/settings.php web/sites/default/
 
 # Start the development environment.
